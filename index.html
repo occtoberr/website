@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>October (occtoberr)</title>
+<meta name="description" content="October’s links: GitHub, YouTube and Discord, plus projects.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🎃%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:dark;
+  --bg:#13151a; --panel:#1c1f27; --line:#2d313c;
+  --text:#ece6da; --muted:#8f95a3;
+  --amber:#f0a030; --red:#e5484d; --green:#6fcf6f;
+  --display:"Silkscreen","Courier New",monospace;
+  --body:"Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1.0625rem/1.6 var(--body);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.wrap{max-width:860px;margin:0 auto;padding:clamp(28px,6vw,72px) 24px 64px}
+
+/* hero */
+.hud{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;font:700 .95rem/1 var(--display);margin-bottom:28px}
+.stat b{font-weight:700}
+.stat.ping b{color:var(--green)} .stat.fps b{color:var(--amber)}
+.stat small{color:var(--muted);font-size:.7rem;margin-left:4px}
+h1{font:800 clamp(3.4rem,13vw,7.5rem)/.95 var(--body);letter-spacing:-.04em;margin:0 0 18px}
+.lede{max-width:34ch;font-size:1.25rem;color:var(--muted);margin:0 0 40px}
+.lede strong{color:var(--text);font-weight:600}
+
+/* socials */
+.socials{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin-bottom:64px}
+.social{display:flex;align-items:center;gap:14px;padding:16px 18px;background:var(--panel);border:1px solid var(--line);border-radius:10px;text-decoration:none;cursor:pointer;font:inherit;color:inherit;text-align:left;width:100%;transition:border-color .15s,transform .15s}
+.social:hover{border-color:var(--amber);transform:translateY(-2px)}
+.social svg{width:26px;height:26px;flex:none;fill:currentColor}
+.social span{display:block;line-height:1.25}
+.social .n{font-weight:600}
+.social .h{color:var(--muted);font-size:.9rem}
+
+/* repos */
+h2{font:700 1.05rem/1 var(--display);margin:0 0 18px;color:var(--amber)}
+.repos{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));padding:0;margin:0;list-style:none}
+.repo a{display:flex;flex-direction:column;height:100%;padding:16px 18px;background:var(--panel);border:1px solid var(--line);border-radius:10px;text-decoration:none;transition:border-color .15s}
+.repo a:hover{border-color:var(--amber)}
+.repo .t{font-weight:600;word-break:break-word}
+.repo .d{color:var(--muted);font-size:.95rem;margin:6px 0 14px;flex:1}
+.repo .m{display:flex;gap:14px;flex-wrap:wrap;font-size:.85rem;color:var(--muted)}
+.tag{border:1px solid var(--line);border-radius:99px;padding:0 8px;font-size:.78rem}
+.note{color:var(--muted);font-size:.95rem}
+footer{margin-top:64px;color:var(--muted);font-size:.9rem}
+.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(20px);background:var(--amber);color:#1a1205;padding:10px 18px;border-radius:8px;font-weight:600;opacity:0;pointer-events:none;transition:.2s}
+.toast.on{opacity:1;transform:translateX(-50%)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <div class="hud" aria-hidden="true">
+    <div class="stat ping"><b id="ping">--</b><small>ms to GitHub</small></div>
+    <div class="stat fps"><b id="fps">--</b><small>fps on this page</small></div>
+  </div>
+
+  <h1>October</h1>
+  <p class="lede"><strong>Minecraft mods, apps, websites</strong> and more, all on my GitHub, plus what I’m working on next.</p>
+
+  <section class="socials" aria-label="Social links">
+    <a class="social" href="https://github.com/occtoberr" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+      <span><span class="n">GitHub</span><span class="h">occtoberr</span></span>
+    </a>
+    <a class="social" href="https://www.youtube.com/@occtoberr" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1c.5-1.9.5-5.8.5-5.8s0-3.9-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg>
+      <span><span class="n">YouTube</span><span class="h">@occtoberr</span></span>
+    </a>
+    <a class="social" href="https://www.tiktok.com/@octoberexe" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.6 6.7a5.2 5.2 0 0 1-3.2-1.7 5.200 5.200 0 0 1-1.300-3.100h-3.300v13.100a2.800 2.800 0 1 1-2-2.700V9a6.200 6.200 0 1 0 5.300 6.100V8.900a8.400 8.400 0 0 0 4.900 1.600V7.200c-.1 0-.3-.2-.4-.5z"/></svg>
+      <span><span class="n">TikTok</span><span class="h">@octoberexe</span></span>
+    </a>
+    <button class="social" id="discord" type="button" aria-label="Copy Discord username gmdoctober">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.6 1.3a18.3 18.3 0 0 0-5.6 0L8.6 3a19.7 19.7 0 0 0-4.9 1.4C.6 9 -.2 13.5.2 18a19.9 19.9 0 0 0 6 3l1.3-2.1c-.7-.3-1.4-.6-2-1l.5-.4a14.2 14.2 0 0 0 12.1 0l.5.4c-.6.4-1.3.7-2 1l1.3 2.1a19.8 19.8 0 0 0 6-3c.5-5.2-.8-9.700-3.600-13.600zM8 15.300c-1.200 0-2.100-1.100-2.100-2.400S6.800 10.500 8 10.500s2.100 1.100 2.100 2.400-.9 2.400-2.100 2.400zm8 0c-1.200 0-2.100-1.100-2.100-2.400s.9-2.400 2.100-2.400 2.100 1.100 2.100 2.400-.9 2.400-2.100 2.400z"/></svg>
+      <span><span class="n">Discord</span><span class="h">gmdoctober (tap to copy)</span></span>
+    </button>
+  </section>
+
+  <section aria-labelledby="kh" style="margin-bottom:64px">
+    <h2 id="kh">Rankings</h2>
+    <div class="socials" style="margin:0">
+      <a class="social" href="https://tiermc.com/player.html?id=1298349205596799027" target="_blank" rel="noopener"><span><span class="n">TierMC</span><span class="h">View my profile</span></span></a>
+      <a class="social" href="https://minemen.club/player/occtober" target="_blank" rel="noopener"><span><span class="n">Minemen Club</span><span class="h">occtober</span></span></a>
+      <a class="social" href="https://pvphq.com/player/f165f7af-d7aa-4d2b-8b3f-1b700541093c" target="_blank" rel="noopener"><span><span class="n">PvPHQ</span><span class="h">View my profile</span></span></a>
+    </div>
+  </section>
+
+  <section aria-labelledby="rh">
+    <h2 id="rh">Repositories</h2>
+    <ul class="repos" id="repos"></ul>
+    <p class="note" id="status">Loading from GitHub…</p>
+  </section>
+
+  <footer>© <span id="yr"></span> October</footer>
+</main>
+<div class="toast" id="toast" role="status">Copied gmdoctober</div>
+
+<script>
+const USER = "occtoberr";
+// Shown if GitHub can't be reached. The live list replaces it.
+const FALLBACK = [{
+  name:"indicators", html_url:"https://github.com/occtoberr/indicators",
+  description:"A customizable Minecraft HUD mod for Fabric: health, ping and FPS on screen.",
+  language:"Java", stargazers_count:null, forks_count:null, fork:true
+}];
+
+document.getElementById("yr").textContent = new Date().getFullYear();
+
+// Discord: copy username
+const toast = document.getElementById("toast");
+document.getElementById("discord").addEventListener("click", async () => {
+  try { await navigator.clipboard.writeText("gmdoctober"); toast.textContent = "Copied gmdoctober"; }
+  catch { toast.textContent = "Discord: gmdoctober"; }
+  toast.classList.add("on"); setTimeout(() => toast.classList.remove("on"), 1800);
+});
+
+// Real FPS counter
+let frames = 0, last = performance.now();
+(function tick(now){
+  frames++;
+  if (now - last >= 1000) {
+    document.getElementById("fps").textContent = Math.round(frames * 1000 / (now - last));
+    frames = 0; last = now;
+  }
+  requestAnimationFrame(tick);
+})(last);
+
+// Real ping to GitHub API
+async function ping(){
+  try {
+    const t = performance.now();
+    await fetch("https://api.github.com/zen", {cache:"no-store"});
+    document.getElementById("ping").textContent = Math.round(performance.now() - t);
+  } catch { document.getElementById("ping").textContent = "--"; }
+}
+
+function esc(s){ return String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+
+function render(list){
+  document.getElementById("repos").innerHTML = list.map(r => `
+    <li class="repo"><a href="${esc(r.html_url)}" target="_blank" rel="noopener">
+      <span class="t">${esc(r.name)}</span>
+      <span class="d">${esc(r.description || "No description yet.")}</span>
+      <span class="m">
+        ${r.language ? `<span>${esc(r.language)}</span>` : ""}
+        ${r.stargazers_count != null ? `<span>★ ${r.stargazers_count}</span>` : ""}
+        ${r.forks_count != null ? `<span>⑂ ${r.forks_count}</span>` : ""}
+        ${r.fork ? `<span class="tag">fork</span>` : ""}
+      </span>
+    </a></li>`).join("");
+}
+
+async function loadRepos(){
+  const status = document.getElementById("status");
+  try {
+    const res = await fetch(`https://api.github.com/users/${USER}/repos?per_page=100&sort=pushed`);
+    if (!res.ok) throw new Error(res.status);
+    const list = await res.json();
+    if (!list.length) { status.textContent = "No public repositories yet."; return; }
+    render(list); status.textContent = "";
+  } catch {
+    render(FALLBACK);
+    status.textContent = "Couldn’t reach GitHub just now, so this may be out of date.";
+  }
+}
+ping(); loadRepos();
+</script>
+</body>
+</html>
